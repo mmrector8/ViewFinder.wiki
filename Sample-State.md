@@ -81,11 +81,40 @@
               { photoId: '63c3adf85d6b6ae70f939937', likerId: '65c3adt85d6b6ae80f2gg2f1' },
               { photoId: '63c3adf85d6b6ae70f939937', likerId: '65c3adt85d6b6ae80fdef654' },
             ]
-          },
+          }
         ],
         __v: 0,
         createdAt: '2023-01-15T07:40:41.372Z',
         updatedAt: '2023-01-15T07:40:41.372Z'
+      }
+    ]
+  },
+
+  photos: {
+    all: [
+      {
+        _id: '63c3adf85d6b6ae70f939599',
+        spotId: '63c3adf85d6b6ae70f2e52f6',
+        userId: '65c3adt85d6b6ae80fdef654',
+        genre: "Landscape",
+        likes: [{ photoId: '63c3adf85d6b6ae70f939599', likerId: '65c3adt85d6b6ae80f2gg2f1' }]
+      },
+      {
+        _id: '63c3adf85d6b6ae70f939682',
+        spotId: '63c3adf85d6b6ae70f2e52f6',
+        userId: '65c3adt85d6b6ae80f2gg2f1',
+        genre: "Landscape",
+        likes: []
+      },
+      {
+        _id: '63c3adf85d6b6ae70f939937',
+        spotId: '63c3adf85d6b6ae70f2e52f6',
+        userId: '65c3adt85d6b6ae80fabc321',
+        genre: "Astrophotography",
+        likes: [
+          { photoId: '63c3adf85d6b6ae70f939937', likerId: '65c3adt85d6b6ae80f2gg2f1' },
+          { photoId: '63c3adf85d6b6ae70f939937', likerId: '65c3adt85d6b6ae80fdef654' },
+        ]
       }
     ]
   }
