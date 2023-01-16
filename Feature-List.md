@@ -10,7 +10,7 @@
 
 ### 3. Locations
   * Users are presented with a map and list of photo spots in a given zipcode or city
-  * Users are able to filter spots by location, accessibility, required transportation, and best time 
+  * Users are able to filter spots by location, conditions, required transportation, and best time 
    of days
   * Users can click on a specific spot to get more details about that spot, as well as see comments.
 
