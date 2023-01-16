@@ -17,7 +17,7 @@
     required: true
   },
   bio: {
-    type: text,
+    type: String,
     required: true
   },
   photos: [{
@@ -91,9 +91,57 @@
 
 ### `comments` collection
 
+```javascript
+{
+  body: {
+    type: String,
+    required: true
+  },
+  userId: {
+    type: ObjectId,
+    ref: "User"
+  },
+  spotId: {
+    type: ObjectId,
+    ref: "Spot"
+  }
+}
+```
 
 ### `likes` collection
 
+```javascript
+{
+  photoId: {
+    type: ObjectId,
+    ref: "Photo"
+  },
+  likerId: {
+    type: ObjectId,
+    ref: "User"
+  }
+}
+```
 
 ### `photos` collection
 
+```javascript
+{
+  url: {
+    type: String,
+    required: true
+  },
+  spotId: {
+    type: ObjectId,
+    ref: "Spot"
+  },
+  userId: {
+    type: ObjectId,
+    ref: "User"
+  },
+  genre: {
+    type: String,
+    required: true
+  }
+}
+```
