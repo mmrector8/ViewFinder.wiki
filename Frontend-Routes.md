@@ -1,9 +1,17 @@
 * `/`
     * `SplashPage`
 * `/users/:id`
-    * `Users`
+    * `Users Show Page`
 * `/spots/:id`
-    * `Spots`
+    * `Spots Show Page`
+* `/spots/new`
+    * `Spots Create`
+* `/spots/:spot_id/edit`
+    * `Spots Edit`
 * `/locations/:id`
-    * `Location`
+    * `Location Show Page`
+* `/locations/new`
+    * `Location Create`
+
+
 
