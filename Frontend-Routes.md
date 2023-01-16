@@ -12,6 +12,8 @@
     * `Location Show Page`
 * `/locations/new`
     * `Location Create`
+* `/locations/:location_id/edit`
+    * `Location Edit`
 
 
 
