@@ -142,6 +142,10 @@
   genre: {
     type: String,
     required: true
-  }
+  },
+  likes: [{
+    type: ObjectId,
+    ref: "Like"
+  }]
 }
 ```
