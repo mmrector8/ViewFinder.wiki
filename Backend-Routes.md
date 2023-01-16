@@ -1,7 +1,7 @@
 ## Users
 * `GET api/users/query=` - to search a specific user
 * `GET api/users/:id` - for a user's profile page 
-* `POST api/users` - to create an account/ new user 
+* `POST api/users` - to create an account/new user 
 
 ## Spots
 * `GET api/spots/query=` - to search a specific spot 
