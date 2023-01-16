@@ -5,15 +5,10 @@
 * `/spots/:id`
     * `Spots Show Page`
 * `/spots/new`
-    * `Spots Create`
-* `/spots/:spot_id/edit`
-    * `Spots Edit`
+    * `Create Spot Page`
 * `/locations/:id`
     * `Location Show Page`
-* `/locations/new`
-    * `Location Create`
-* `/locations/:location_id/edit`
-    * `Location Edit`
+
 
 
 
