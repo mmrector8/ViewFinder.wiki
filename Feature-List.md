@@ -27,11 +27,8 @@
 ### 6. Search 
   * Users are able to search for locations, spots, and users
 
-### 7. Users
-   * Users are able to view all of the uploaded photos of other users
-
-### 8. Likes
+### 7. Likes
    * Users can like a photo when logged in
    * Users can remove their likes from a photo
 
-### 9. Production README
+### 8. Production README
