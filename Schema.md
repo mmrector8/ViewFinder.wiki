@@ -22,13 +22,53 @@
   },
   photos: [{
     type: ObjectId, 
-    ref: "User"
+    ref: "Photo"
   }]
 }
 ```
 
 ### `spots` collection
 
+```javascript
+{
+  latitude: {
+    type: Number,
+    required: true,
+  },
+  longitude: {
+    type: Number,
+    required: true,
+  },
+  name: {
+    type: String,
+    required: true
+  },
+  comments: [{
+    type: ObjectId,
+    ref: "Comment"
+  }],
+  photos: [{
+    type: ObjectId, 
+    ref: "Photo"
+  }],
+  condition: {
+    type: String,
+    required: true
+  },
+  transportation: {
+    type: String,
+    required: true
+  },
+  bestTimeOfDay: {
+    type: String,
+    required: true
+  },
+  payment: {
+    type: String,
+    required: true
+  }
+}
+```
 
 ### `locations` collection
 
