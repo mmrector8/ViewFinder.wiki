@@ -130,6 +130,9 @@
     type: String,
     required: true
   },
+  description: {
+    type: String
+  },
   condition: {
     type: String,
     required: true
