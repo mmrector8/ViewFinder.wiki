@@ -1,13 +1,13 @@
 * `/`
     * `SplashPage`
 * `/users/:id`
-    * `Users Show Page`
+    * `UserShowPage`
 * `/spots/:id`
-    * `Spots Show Page`
+    * `SpotShowPage`
 * `/spots/new`
-    * `Create Spot Page`
+    * `CreateSpotPage`
 * `/locations/:id`
-    * `Location Show Page`
+    * `LocationShowPage`
 
 
 
