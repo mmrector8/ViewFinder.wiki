@@ -72,6 +72,22 @@
 
 ### `locations` collection
 
+```javascript
+{
+  zipcode: {
+    type: Number,
+    required: true
+  },
+  cityName: {
+    type: String,
+    required: true
+  },
+  spots: [{
+    type: ObjectId,
+    ref: "Spot"
+  }]
+}
+```
 
 ### `comments` collection
 
