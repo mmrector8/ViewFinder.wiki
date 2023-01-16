@@ -4,8 +4,6 @@
     * `UserShowPage`
 * `/spots/:id`
     * `SpotShowPage`
-* `/spots/new`
-    * `CreateSpotPage`
 * `/locations/:id`
     * `LocationShowPage`
 
