@@ -20,6 +20,9 @@
     type: String,
     required: true
   },
+  profilePicUrl: {
+    type: String
+  },
   photos: [{
     type: ObjectId, 
     ref: "Photo"
@@ -50,23 +53,7 @@
   photos: [{
     type: ObjectId, 
     ref: "Photo"
-  }],
-  condition: {
-    type: String,
-    required: true
-  },
-  transportation: {
-    type: String,
-    required: true
-  },
-  bestTimeOfDay: {
-    type: String,
-    required: true
-  },
-  payment: {
-    type: String,
-    required: true
-  }
+  }]
 }
 ```
 
@@ -143,6 +130,22 @@
     type: String,
     required: true
   },
+  condition: {
+    type: String,
+    required: true
+  },
+  transportation: {
+    type: String,
+    required: true
+  },
+  bestTimeOfDay: {
+    type: String,
+    required: true
+  },
+  payment: {
+    type: String,
+    required: true
+  }
   likes: [{
     type: ObjectId,
     ref: "Like"
