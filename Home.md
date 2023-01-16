@@ -4,7 +4,7 @@
 
 [ViewFinder Live Link]()
 
-* [Features List](Features-List)
+* [Feature List](Feature-List)
 * [Schema](Schema)
 * [Sample State](Sample-State)
 * [Frontend Routes](Frontend-Routes)
