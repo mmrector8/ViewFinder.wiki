@@ -2,7 +2,7 @@
 
 ## ViewFinder Design Documents
 
-[https://viewfinder.onrender.com/]()
+[ViewFinder](https://viewfinder.onrender.com/)
 
 * [Feature List](Feature-List)
 * [Schema](Schema)
