@@ -9,19 +9,16 @@
   * Users cannot use certain features without logging in
 
 ### 3. Locations
-  * Users are presented with a map and list of photo spots in a given zipcode or city
-  * Users are able to filter spots by location, conditions, required transportation, and best time 
-   of days
+  * Users are presented with a map and list of photo spots in a given county
   * Users can click on a specific spot to get more details about that spot, as well as see comments.
 
 ### 4. Spots
   * Users are able to create a spot by uploading a photo
   * Users can upload a photo that they took to an existing spot
-  * Users can delete their photos they posted on a spot
 
 ### 5. Comments
   * Users can create a comment on a spot show page when logged in
-  * Users an update and delete their own comments
+  * Users can update and delete their own comments
   * Users cannot delete other users' comments
 
 ### 6. Search 
